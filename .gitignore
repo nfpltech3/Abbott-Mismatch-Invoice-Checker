@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+build/
+dist/
+*.log
+*.xlsx
+*.csv
+!22092025 Material Sheet of ADD.xlsx
+!add Import Item Report 02-JUN-2026_03_41_PM.xlsx
+!Commercial Invoice_S2601798505_extract.csv
+.env
